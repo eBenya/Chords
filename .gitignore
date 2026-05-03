@@ -1,8 +1,24 @@
 # Ignore volatile UI-related state
 
+# Игнорировать кэш и временные файлы
 .obsidian/workspace.json
-.obsidian/app.json
-.obsidian
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+.trash/
+
+# Работа с плагинами: игнорируем код, но сохраняем настройки
+.obsidian/plugins/**/*
+!.obsidian/plugins/*/
+!.obsidian/plugins/*/data.json
+.obsidian/plugins/obsidian-git/
+
+# Игнорировать системные файлы (macOS/Windows)
+.DS_Store
+Thumbs.db
+
+# Игнорировать корзину Obsidian
+.trash/
 
 # Ignore system and editor files (more specific to what I do)
 .vscode/
