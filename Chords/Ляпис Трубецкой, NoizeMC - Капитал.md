@@ -3,6 +3,7 @@ tags:
   - ЛяписТрубецкой
   - NoizeMC
   - Капитал
+autors: Noize MC
 ---
 ```chords
 Вступление: Am | F | Dm | E }x6 

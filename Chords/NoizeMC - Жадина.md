@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - Жадина
+autors: Noize MC
 ---
 ```chords
 Вступление: E F#m G A

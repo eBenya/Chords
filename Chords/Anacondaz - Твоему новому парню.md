@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ТвоемуНовомуПарню
+autors: Anacondaz
 ---
 ```chords
 

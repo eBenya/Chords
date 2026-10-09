@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - СтолетняяВойна
+autors: Noize MC
 ---
 ```chords
 [Куплет 1]

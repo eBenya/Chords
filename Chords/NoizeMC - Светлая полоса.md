@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - СветлаяПолоса
+autors: Noize MC
 ---
 ```chords
 

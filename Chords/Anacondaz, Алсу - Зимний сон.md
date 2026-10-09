@@ -3,6 +3,7 @@ tags:
   - Anacondaz
   - Алсу
   - ЗимнийСон
+autors: Anacondaz
 ---
 ```chords
 

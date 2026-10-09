@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - НаРаботе
+autors: Noize MC
 ---
 ```chords
 Припев:

@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ДваВопроса
+autors: Anacondaz
 ---
 ```chords
 

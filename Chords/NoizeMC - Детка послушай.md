@@ -4,6 +4,7 @@ tags:
   - ДеткаПослушай
   - 
 about: Гемор, надо переслушивать
+autors: Noize MC
 ---
 ```chords
 

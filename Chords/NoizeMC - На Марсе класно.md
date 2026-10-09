@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - НаМарсеКласно
+autors: Noize MC
 ---
 ```chords
 G                      Em

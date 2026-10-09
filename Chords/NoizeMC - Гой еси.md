@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ГойЕси
+autors: Noize MC
 ---
 ```chords
 [Куплет 1]

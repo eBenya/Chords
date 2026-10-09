@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ВсеКакУЛюдей
+autors: Noize MC
 ---
 ```chords
 

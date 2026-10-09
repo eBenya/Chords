@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - КокаКолаZero
+autors: Anacondaz
 ---
 ```chords
 

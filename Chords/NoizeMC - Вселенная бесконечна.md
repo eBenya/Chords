@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ВселеннаяБесконечна
+autors: Noize MC
 ---
 
 [Вступление]:

@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - СельмаЛагерлёф
+autors: Noize MC
 ---
 ```chords
 

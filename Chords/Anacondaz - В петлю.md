@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ВПетлю
+autors: Anacondaz
 ---
 ```chords
 

@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - МоеМоре
+autors: Noize MC
 ---
 ```chords
 

@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - МамаЯЛюблю
+autors: Anacondaz
 ---
 ```chords
 

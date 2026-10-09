@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - Выдыхай
+autors: Noize MC
 ---
 ```chords
 

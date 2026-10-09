@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - Серым
+autors: Anacondaz
 ---
 ```chords
 

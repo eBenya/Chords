@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ПервыеСимптомы
+autors: Noize MC
 ---
 ```chords
 

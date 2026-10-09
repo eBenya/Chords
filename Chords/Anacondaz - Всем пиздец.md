@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ВсемПиздец
+autors: Anacondaz
 ---
 ```chords
 ПРИПЕВ 1

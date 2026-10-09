@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - КромеЛюбви
+autors: Anacondaz
 ---
 ```chords
 

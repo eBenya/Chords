@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - Грабли
+autors: Noize MC
 ---
 ```chords
 F#m                      A

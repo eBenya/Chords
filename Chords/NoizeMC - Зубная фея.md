@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ЗубнаяФея
+autors: Noize MC
 ---
 ```chords
 

@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - Юра
+autors: Anacondaz
 ---
 ```chords
 

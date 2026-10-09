@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - 37_5
+autors: Anacondaz
 ---
 
 ```chords

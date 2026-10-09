@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - Джеймесон
+autors: Noize MC
 ---
 ```chords
 *Куплет: Б-3-2-3-Б-1-3*

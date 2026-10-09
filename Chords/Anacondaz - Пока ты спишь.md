@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ПокаТыСпишь
+autors: Anacondaz
 ---
 ```chords
 

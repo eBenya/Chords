@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ЖдуЧуда
+autors: Anacondaz
 ---
 ```chords
 КУПЛЕТ 1

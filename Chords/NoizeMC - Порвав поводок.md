@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ПорвавПоводок
+autors: Noize MC
 ---
 ```chords
 [Припев] x2

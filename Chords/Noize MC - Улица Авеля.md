@@ -2,6 +2,7 @@
 tags:
   - УлицаАвеля
   - NoizeMC
+autors: Noize MC
 ---
 ```chords
 [Вступление]

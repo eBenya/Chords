@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - Вояджер1
+autors: Noize MC
 ---
 ```chords
 

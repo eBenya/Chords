@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - Скейтборд
+autors: Anacondaz
 ---
 ```chords
 

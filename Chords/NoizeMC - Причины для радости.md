@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ПричиныДляРадости
+autors: Noize MC
 ---
 ```chords
 

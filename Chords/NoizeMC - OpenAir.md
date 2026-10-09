@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - OpenAir
+autors: Noize MC
 ---
 ```chords
 *куплет на повер, припев на обычных*

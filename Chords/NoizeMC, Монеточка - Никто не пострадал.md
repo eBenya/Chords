@@ -3,6 +3,7 @@ tags:
   - NoizeMC
   - Монеточка
   - НиктоНеПострадал
+autors: Noize MC; Монеточка;
 ---
 ```chords
 [Verse 1]

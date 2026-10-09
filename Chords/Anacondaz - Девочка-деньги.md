@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ДевочкаДеньги
+autors: Anacondaz
 ---
 ```chords
 [Куплет 1]

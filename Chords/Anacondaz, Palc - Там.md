@@ -3,6 +3,7 @@ tags:
   - Anacondaz
   - PALC
   - Там
+autors: Anacondaz
 ---
 ```chords
 

@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ПесняПредателя
+autors: Noize MC
 ---
 ```chords
 

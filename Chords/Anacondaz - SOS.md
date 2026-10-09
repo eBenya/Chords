@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - SOS
+autors: Anacondaz
 ---
 ```chords
 

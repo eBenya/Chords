@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - Дождь
+autors: Noize MC
 ---
 ```chords
 Вступление:

@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - Биоразлагаемы
+autors: Anacondaz
 ---
 ```chords
 ПРИПЕВ 1 x2

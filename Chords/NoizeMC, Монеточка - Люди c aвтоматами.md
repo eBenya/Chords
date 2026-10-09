@@ -3,6 +3,7 @@ tags:
   - NoizeMC
   - Монеточка
   - ЛюдиСАвтоматами
+autors: Noize MC; Монеточка;
 ---
 ```chords
 Bm          C                 

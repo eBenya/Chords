@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ГоворящиеГоловы
+autors: Noize MC
 ---
 ```chords
 

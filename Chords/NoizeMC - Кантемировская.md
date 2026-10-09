@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - Кантемировская
+autors: Noize MC
 ---
 ```chords
 [Куплет 1]

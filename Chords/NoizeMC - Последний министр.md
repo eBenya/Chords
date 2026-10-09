@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - ПоследнийМинистр
+autors: Noize MC
 ---
 ```chords
 [Куплет 1]

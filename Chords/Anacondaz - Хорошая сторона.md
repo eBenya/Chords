@@ -2,6 +2,7 @@
 tags:
   - Anacondaz
   - ХорошаяСторона
+autors: Anacondaz
 ---
 ```chords
 

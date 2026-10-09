@@ -3,6 +3,7 @@ tags:
   - NoizeMC
   - Монеточка
   - ЖитьБезОстатка
+autors: Noize MC; Монеточка;
 ---
 ```chords
 [Припев: Noize MC & Монеточка]

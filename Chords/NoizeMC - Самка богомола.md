@@ -2,6 +2,7 @@
 tags:
   - NoizeMC
   - СамкаБогомола
+autors: Noize MC
 ---
 ```chords
 [Вступление]
