@@ -1,6 +1,7 @@
 ---
 tags:
   - Oxxxymiron
+  - НЛО
 ---
 ```chords
 бой 6-а

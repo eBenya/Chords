@@ -1,5 +1,7 @@
 ---
 tags:
+  - Oxxxymiron
+  - ДевочкаПиздец
 ---
 ```chords
 Intro: Gm D# Cm 

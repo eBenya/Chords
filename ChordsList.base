@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.inFolder("Chords")
+views:
+  - type: table
+    name: View
+    order:
+      - file.name
+      - tags
+      - trackName
+      - autors

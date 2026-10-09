@@ -2,6 +2,8 @@
 tags:
   - Anacondaz
   - Поезда
+autors: Anacondaz
+trackName: Поезда
 ---
 ```chords
 
