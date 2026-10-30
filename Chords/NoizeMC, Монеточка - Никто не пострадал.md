@@ -5,7 +5,7 @@ tags:
   - НиктоНеПострадал
 autors: Noize MC; Монеточка;
 ---
-```chords
+```chords-guitar
 [Verse 1]
 
 E                C#m
