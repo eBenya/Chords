@@ -7,7 +7,7 @@ autors: Noize MC
 ```chords
 
 Припев:
-Am                              C
+Am                 C
 Жить птицами в метро
                   Em
 Чирикать в вестибюле

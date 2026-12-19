@@ -4,6 +4,7 @@ tags:
   - СтолетняяВойна
 autors: Noize MC
 ---
+
 ```chords
 [Куплет 1]
 Bm
